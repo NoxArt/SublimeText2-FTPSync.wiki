@@ -1,0 +1,1 @@
+Welcome to the SublimeText2-FTPSync wiki!
