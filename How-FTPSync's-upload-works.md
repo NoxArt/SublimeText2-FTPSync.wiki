@@ -1,4 +1,4 @@
-When **FTPSync** is tasked to upload a certain file, it looks whether the file should not be ignored. Then it will try to look in current and all parent folders in a path whether they contain **ftpsync.settings** file until one is found (or ends up with none).
+When **FTPSync** is tasked to upload a certain file, it looks whether the file should not be ignored. Then it will try to look in current and all parent folders in a path whether they contain **ftpsync.settings** file until the nearest is found (or ends up with none). 
 
     Example:
     Uploading /foo/bar/test.json
@@ -8,7 +8,7 @@ When **FTPSync** is tasked to upload a certain file, it looks whether the file s
 
 If none is found, then the task ends with no upload performed.
 
-Otherwise it takes the settings and merges each connection entry with _project\_defaults_ part in https://github.com/NoxArt/SublimeText2-FTPSync/blob/master/ftpsync.sublime-settings for default values.
+Otherwise it takes the contents of the nearest one and merges each connection entry with _project\_defaults_ part in https://github.com/NoxArt/SublimeText2-FTPSync/blob/master/ftpsync.sublime-settings for default values.
 
 Unless the file should be ignored by connection's settings, FTPSync then performs upload using _ftplib.storbinary_ (for FTP(S) uploads) and prints a message.
 
