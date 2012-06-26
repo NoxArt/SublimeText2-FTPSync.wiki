@@ -5,7 +5,7 @@ Preferences > Package Settings > FTPSync:
 Shows the default settings for FTPSync and individual connections
 
 * **Settings - user**
-This lets you override these default settings, see http://www.sublimetext.com/docs/2/settings.html
+This lets you override these default settings, see http://www.sublimetext.com/docs/2/settings.html for more information about Sublime Text 2's settings system
 
 * **Setup FTPSync in this folder**
 Creates *ftpsync.settings* file in the folder where the currently viewed file is located. This file let's you configure FTPSync to manage files in that folder and folders beneath it
