@@ -11,6 +11,8 @@ This lets you override these default settings, see http://www.sublimetext.com/do
 Creates *ftpsync.settings* file in the folder where the currently viewed file is located. This file let's you configure FTPSync to manage files in that folder and folders beneath it
 
 ## Context menu
+FTPSync:
+
 * **Upload [ftp_sync_target, paths: {}]** Uploads selected files and folders to remote servers
 
 * **Download [ftp_sync_down_target, paths: {}]** Downloads all new or newer files from the first defined remote server
