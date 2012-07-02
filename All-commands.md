@@ -7,23 +7,25 @@ Shows the default settings for FTPSync and individual connections
 * **Settings - user**
 This lets you override these default settings, see http://www.sublimetext.com/docs/2/settings.html for more information about Sublime Text 2's settings system
 
-* **Setup FTPSync in this folder**
+* **Setup FTPSync in this folder [ftp_sync_new_settings, dirs: {}]**
 Creates *ftpsync.settings* file in the folder where the currently viewed file is located. This file let's you configure FTPSync to manage files in that folder and folders beneath it
 
 ## Context menu
-* **Upload** Uploads selected files and folders to remote servers
+* **Upload [ftp_sync_target, paths: {}]** Uploads selected files and folders to remote servers
 
-* **Download** Downloads all new or newer files from the first defined remote server
+* **Download [ftp_sync_down_target, paths: {}]** Downloads all new or newer files from the first defined remote server
 
-* **Download Forced** Downloads all selected files and folders from the first defined remote server
+* **Download Forced [ftp_sync_down_target, paths: {}, forced: true]** Downloads all selected files and folders from the first defined remote server
 
-* **Setup FTPSync in this folder** Creates *ftpsync.settings* file in the folder where the currently viewed file is located. This file let's you configure FTPSync to manage files in that folder and folders beneath it
+* **Rename [ftp_sync_rename, paths: {}]** Renames given file on the disk and on remote locations
+
+* **Setup FTPSync in this folder [ftp_sync_new_settings, dirs: {}]** Creates *ftpsync.settings* file in the folder where the currently viewed file is located. This file let's you configure FTPSync to manage files in that folder and folders beneath it
 
 ## Command pallete
-* **FTPSync: Check current file** Checks remotes servers whether there's a newer or different version of current file on any of servers, offers a menu to choose a source to download from (or keep the current file as is)
+* **FTPSync: Check current file [ftp_sync_check_current]** Checks remotes servers whether there's a newer or different version of current file on any of servers, offers a menu to choose a source to download from (or keep the current file as is)
 
-* **FTPSync: Download current file** Downloads the current file from server
+* **FTPSync: Download current file [ftp_sync_down_current]** Downloads the current file from server
 
-* **FTPSync: Upload current file** Uploads the current file from server
+* **FTPSync: Upload current file [ftp_sync_current]** Uploads the current file from server
 
-* **FTPSync: Setup FTPSync in this folder** Creates *ftpsync.settings* file in the folder where the currently viewed file is located. This file let's you configure FTPSync to manage files in that folder and folders beneath it
+* **FTPSync: Setup FTPSync in this folder [ftp_sync_new_settings, dirs: {}]** Creates *ftpsync.settings* file in the folder where the currently viewed file is located. This file let's you configure FTPSync to manage files in that folder and folders beneath it
