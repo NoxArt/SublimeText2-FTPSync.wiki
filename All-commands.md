@@ -15,9 +15,7 @@ FTPSync:
 
 * **Upload [ftp_sync_target, paths: {}]** Uploads selected files and folders to remote servers
 
-* **Download [ftp_sync_down_target, paths: {}]** Downloads all new or newer files from the first defined remote server
-
-* **Download Forced [ftp_sync_down_target, paths: {}, forced: true]** Downloads all selected files and folders from the first defined remote server
+* **Download [ftp_sync_down_target, paths: {}]** Downloads all files from the first defined remote server
 
 * **Rename [ftp_sync_rename, paths: {}]** Renames given file on the disk and on remote locations
 
