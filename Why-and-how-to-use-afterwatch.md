@@ -23,7 +23,7 @@ These nested lists should contain 2 values:
 
 The process then happens as follows (example):
 
-1. Made some changes to a .css file
+1. Made some changes to a .less file
 2. Hit save
 3. Files matching the after_save_watch gets indexed
 4. Waits for delay
