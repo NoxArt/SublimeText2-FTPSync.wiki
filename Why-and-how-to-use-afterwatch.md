@@ -43,5 +43,5 @@ Example project:
     "default": {
         "upload_on_save": true,
         "upload_delay": 3,
-        "after_save_watch": [["public/css", "*.css"]]
+        "after_save_watch": [ [ "public/css", "*.css" ] ]
     }
