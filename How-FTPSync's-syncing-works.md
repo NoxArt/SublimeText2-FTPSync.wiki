@@ -1,4 +1,4 @@
-When **FTPSync** is tasked to upload a certain file, it looks whether the file should not be ignored. Then it will try to look in current and all parent folders in a path whether they contain **ftpsync.settings** file until the nearest is found (or ends up with none). 
+When **FTPSync** is tasked to up/download a certain file, it looks whether the file should not be ignored. Then it will try to look in current and all parent folders in a path whether they contain **ftpsync.settings** file until the nearest is found (or ends up with none). 
 
     Example:
     Uploading /foo/bar/test.json
