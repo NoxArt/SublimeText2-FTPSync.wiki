@@ -14,7 +14,7 @@
             overwrite_newer_prevention: {bool=true}, // overwrite protection when remote file is newer
             upload_delay: {int=0}, // delays [seconds] upload triggered by upload_on_save
 
-            encoding: {string=auto}, // encoding used for filenames on FTP server; auto = UTF8 if extension enabled, otherwise nothing
+            encoding: {string=auto}, // encoding for filenames on FTP server;auto = UTF8 if extension enabled, else nothing
             port: {int=21}, // remote port, pretty much always 21, unless SFTP
             tls: {bool=false}, // set true to use secured transfer, recommended! (server needs to support)
             passive: {bool=true}, // whether to use passive or active connection
