@@ -35,6 +35,10 @@ _Windows_: `\\\\somefolder\\\\`
 * If you want to exclude certain file type:  
 `\\.cache`
 
+* If you want to exclude file based on partial file name
+`abc.*?\\.txt`
+`product\\.(list|info).\\d+\\.cache`
+
 * Exclude certain file types, but only below certain folder:  
 _Unix_: `/log/.*?\\.html`  
 _Windows_: `\\\\log\\\\.*?\\.html`
