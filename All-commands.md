@@ -19,6 +19,10 @@ FTPSync:
 
 * **Rename [ftp_sync_rename, paths: {}]** Renames given file on the disk and on remote locations
 
+* **Browse [ftp_sync_browse]** Open Remote Browser in project's root
+
+* **Browse from last path [ftp_sync_browse_last]** Open Remote Browser in last path opened in it or in project's root
+
 * **Setup FTPSync in this folder [ftp_sync_new_settings, dirs: {}]** Creates *ftpsync.settings* file in the folder where the currently viewed file is located. This file let's you configure FTPSync to manage files in that folder and folders beneath it
 
 ## Command pallete
@@ -27,5 +31,9 @@ FTPSync:
 * **FTPSync: Download current file [ftp_sync_down_current]** Downloads the current file from server
 
 * **FTPSync: Upload current file [ftp_sync_current]** Uploads the current file from server
+
+* **Browse [ftp_sync_browse]** Open Remote Browser in project's root
+
+* **Browse from last path [ftp_sync_browse_last]** Open Remote Browser in last path opened in it or in project's root
 
 * **FTPSync: Setup FTPSync in this folder [ftp_sync_new_settings, dirs: {}]** Creates *ftpsync.settings* file in the folder where the currently viewed file is located. This file let's you configure FTPSync to manage files in that folder and folders beneath it
