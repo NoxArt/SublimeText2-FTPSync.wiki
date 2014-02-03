@@ -13,6 +13,7 @@
             download_on_open: {bool=false}, // checks whether there's a newer remote file on opening a file
             overwrite_newer_prevention: {bool=true}, // overwrite protection when remote file is newer
             upload_delay: {int=0}, // delays [seconds] upload triggered by upload_on_save
+            use_tempfile: {bool=true}, // when downloading first download to temporary file and then replace it
 
             encoding: {string=auto}, // encoding for filenames on FTP server;auto = UTF8 if extension enabled, else nothing
             port: {int=21}, // remote port, pretty much always 21, unless SFTP
