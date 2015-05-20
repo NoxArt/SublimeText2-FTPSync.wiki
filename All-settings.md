@@ -49,7 +49,8 @@ Following settings are extra settings used for finding out specific information 
         debug_remote_paths: bool, // with download or listing prints translated remote path
         after_save_watch: bool, // prints information about scanning of files for after save watch
         debug_get_local_path: bool, // prints info for translation of remote path to local path
-        debug_mfmt: bool // prints info about usage of MFMT command - setting remote last modified value
+        debug_mfmt: bool, // prints info about usage of MFMT command - setting remote last modified value
+        debug_overwrite_prevention: bool // prints info about overwrite_prevention - times etc.
     }
 
 Example:
