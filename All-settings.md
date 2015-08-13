@@ -63,7 +63,7 @@ Example:
             "path": "...",
 
             "debug_extras": {
-                "print_list_results": true,
+                "print_list_result": true,
                 "debug_mfmt": true
             }
         }
